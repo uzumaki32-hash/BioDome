@@ -1,0 +1,25 @@
+dome Prueba {
+    int a = 1@.1;
+    sensor temperature 1temp @A1;
+    sensor temperature temp @A;
+    sensor agua b @A2;
+    sensor humidity hum @A3
+    actuator irrigation riego @B1;
+    x = 5 + * 3 # 2;
+
+    every 10min {
+        a = 25. + 3;
+        temp = temp + 1;
+        activate;
+        activate riego -> 5;
+        if (temp ! 30C) { log "a\x"; }
+        if (temp > ) { log "b"; }
+        if (temp + 1 > 30C) { log "c"; }
+        if (temp > 30c { log "d"; }
+        else { log "e"; } else log "f";
+        alert "Calor;
+    }
+    sensor light luz @A4;
+}
+log "fin";
+/* comentario sin cerrar
