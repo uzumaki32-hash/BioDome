@@ -19,8 +19,7 @@ Proyecto de la materia **Lenguajes y Autómatas I**. Este repositorio contiene e
 
 ```
 BioDome/
-├── README.md                
-├── docs/                     
+├── README.md                                    
 ├── ejemplos/
 │   └── Invernadero.bdl       
 ├── backend/                  
