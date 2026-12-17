@@ -19,43 +19,43 @@ Proyecto de la materia **Lenguajes y Autómatas I**. Este repositorio contiene e
 
 ```
 BioDome/
-├── README.md                 ← este archivo
-├── docs/                     ← especificación del lenguaje (ER, autómatas, tokens...)
+├── README.md                
+├── docs/                     
 ├── ejemplos/
-│   └── Invernadero.bdl       ← programa de prueba
-├── backend/                  ← Java 21 + Maven + Javalin (puerto 7070)
+│   └── Invernadero.bdl       
+├── backend/                  
 │   ├── pom.xml
 │   └── src/
 │       ├── main/java/bdl/
 │       │   ├── lexer/
-│       │   │   ├── TipoToken.java           ← enum con todos los tokens (aquí están las palabras reservadas)
-│       │   │   ├── PalabrasReservadas.java  ← tabla de búsqueda de reservadas
-│       │   │   ├── Lexer.java               ← el analizador léxico
-│       │   │   ├── Token.java               ← (tipo, categoría, lexema, línea, columna)
-│       │   │   ├── Simbolo.java             ← entrada de la tabla de símbolos
-│       │   │   ├── ErrorLexico.java         ← (código, mensaje, línea, columna)
-│       │   │   └── ResultadoLexico.java     ← tokens + errores + símbolos
+│       │   │   ├── TipoToken.java           
+│       │   │   ├── PalabrasReservadas.java  
+│       │   │   ├── Lexer.java               
+│       │   │   ├── Token.java               
+│       │   │   ├── Simbolo.java             
+│       │   │   ├── ErrorLexico.java        
+│       │   │   └── ResultadoLexico.java    
 │       │   ├── parser/
-│       │   │   ├── Parser.java              ← el analizador sintáctico (un método por regla)
-│       │   │   ├── Nodo.java                ← nodo del árbol sintáctico
-│       │   │   ├── ErrorSintactico.java     ← (código, mensaje, línea, columna)
-│       │   │   ├── Declaracion.java         ← categoría, tipo y ubicación de cada nombre
-│       │   │   └── ResultadoSintactico.java ← árbol + errores + declaraciones
+│       │   │   ├── Parser.java              
+│       │   │   ├── Nodo.java                
+│       │   │   ├── ErrorSintactico.java     
+│       │   │   ├── Declaracion.java         
+│       │   │   └── ResultadoSintactico.java 
 │       │   └── api/
-│       │       └── Servidor.java            ← API HTTP
+│       │       └── Servidor.java            
 │       └── test/java/bdl/
-│           ├── lexer/LexerTest.java         ← pruebas JUnit del léxico
-│           └── parser/ParserTest.java       ← pruebas JUnit del sintáctico
-└── frontend/                 ← Vite + TypeScript (puerto 5173)
+│           ├── lexer/LexerTest.java          
+│           └── parser/ParserTest.java      
+└── frontend/                 
     ├── package.json
-    ├── vite.config.ts        ← redirige /api → backend :7070
+    ├── vite.config.ts        
     ├── index.html
     └── src/
-        ├── main.ts           ← punto de entrada: qué pasa al pulsar Analizar
-        ├── editor.ts         ← editor (números de línea, Tab, Ctrl+Enter)
-        ├── resaltado.ts      ← colores del código mientras se escribe (como MatrixCore)
-        ├── tablas.ts         ← tablas de resultados y pestañas
-        ├── api.ts            ← ÚNICO archivo que habla con el backend
+        ├── main.ts           
+        ├── editor.ts         
+        ├── resaltado.ts     
+        ├── tablas.ts         
+        ├── api.ts            
         └── style.css
 ```
 
